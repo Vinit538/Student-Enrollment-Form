@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Student Enrollment Form</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h2>Student Enrollment Form</h2>
+
+<form id="enrollmentForm">
+    <label>Full Name:</label>
+    <input type="text" id="name" placeholder="Full Name"
+    required pattern="[a-zA-Z ]{3,30}"
+    title="Name must be more than 3 characters"
+    name="Name"
+    >
+    <label>Email:</label>
+    <input type="email" id="email" placeholder="Email"
+    required
+    title="Enter Valid Email Id"
+    >
+
+    <label>Phone:</label>
+    <input type="text" id="phone" placeholder="Phone No"
+    required 
+    title="Enter Valid Phone No"
+    >
+
+    <label>Gender:</label>
+    <select id="gender" required title="Select the Gender">
+        <option value="">Select</option>
+        <option>Male</option>
+        <option>Female</option>
+    </select>
+
+    <label>Date of Birth:</label>
+    <input type="date" id="dob" title="Enter the DOB">
+
+    <label>Course:</label>
+    <select id="course" required title="Select the Course">
+        <option value="">Select Course</option>
+        <option>Java</option>
+        <option>Python</option>
+        <option>Web Development</option>
+        <option>Data Science</option>
+    </select>
+
+    <button type="submit">Enroll</button>
+</form>
+
+<p id="message"></p>
+
+<script src="script.js"></script>
+</body>
+</html>
